@@ -1,0 +1,22 @@
+{
+  "aadyasengar": {
+    "username": "aadyasengar",
+    "password_hash": "scrypt:32768:8:1$7s8qQTi9Wvv0NWC4$11860e54c8a0a91769aed6e3286f7bbfd6b6a5329315a9d4d2d0179ef6ff520a01303b6b9bc0ffaa4b1384c24b0e644202a53f22b0334786ef2a0a5decb7c149",
+    "role": "Patient"
+  },
+  "pat_val_512": {
+    "username": "pat_val_512",
+    "password_hash": "scrypt:32768:8:1$DmVihWhUf7fGtYj2$d701a88834cacc2edf4780c391ef87493034387bf7ea99703970db84e98eb6f97583a1bef49f8a1e9063d5778ddc7d266a34ce91a4f932a1075a530a441ae15f",
+    "role": "Patient"
+  },
+  "analyst_val_1": {
+    "username": "analyst_val_1",
+    "password_hash": "scrypt:32768:8:1$sLEmUB5cM6DLo3PX$320c5b9a126c63ae6d81a5312ff7c1bc3b6f0517875a25500aa1bf134bbd232f67a6407a14de4c3ca2a48f121dd71dc51599374778de0cf57e41b227310c4c28",
+    "role": "Pharma Analyst"
+  },
+  "patient_val_1": {
+    "username": "patient_val_1",
+    "password_hash": "scrypt:32768:8:1$YGeTFaD2pFxoLrHn$fd4d91e7928cf4d4d72897bf850d0cb586b0aaf15763a92bfc8c2b62eb43d95838863022fb59241551f95c1b69bb49482c9b2252b32b65eba988aeaa39b5adb6",
+    "role": "Patient"
+  }
+}

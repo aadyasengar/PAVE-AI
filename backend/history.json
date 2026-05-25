@@ -1,0 +1,118 @@
+[
+  {
+    "text": "I started ibuprofen and now I feel severe nausea and dizziness",
+    "drugs": [
+      "ibuprofen"
+    ],
+    "symptoms": [
+      "nausea",
+      "dizziness"
+    ],
+    "risk_score": 85,
+    "risk_level": "HIGH",
+    "timestamp": "2026-05-17 14:10:00",
+    "username": "patient_alex",
+    "conclusion": "High probability of adverse drug reaction",
+    "suggestion": "Consult a doctor immediately."
+  },
+  {
+    "text": "After taking azithromycin I developed rash and headache",
+    "drugs": [
+      "azithromycin"
+    ],
+    "symptoms": [
+      "rash",
+      "headache"
+    ],
+    "risk_score": 75,
+    "risk_level": "HIGH",
+    "timestamp": "2026-05-17 12:45:00",
+    "username": "patient_sarah",
+    "conclusion": "High probability of adverse drug reaction",
+    "suggestion": "Consult a doctor immediately."
+  },
+  {
+    "text": "I took aspirin and now have some stomach pain",
+    "drugs": [
+      "aspirin"
+    ],
+    "symptoms": [
+      "stomach pain"
+    ],
+    "risk_score": 52,
+    "risk_level": "MEDIUM",
+    "timestamp": "2026-05-17 10:30:00",
+    "username": "patient_john",
+    "conclusion": "Medium probability of adverse drug reaction",
+    "suggestion": "Monitor symptoms and seek medical advice if needed."
+  },
+  {
+    "text": "I took paracetamol and feel perfectly fine",
+    "drugs": [
+      "paracetamol"
+    ],
+    "symptoms": [],
+    "risk_score": 25,
+    "risk_level": "LOW",
+    "timestamp": "2026-05-17 09:15:00",
+    "username": "patient_emma",
+    "conclusion": "Low probability of adverse drug reaction",
+    "suggestion": "No immediate action required."
+  },
+  {
+    "text": "I started ibuprofen and now I feel severe nausea and dizziness.",
+    "original_text": "I started ibuprofen and now I feel severe nausea and dizziness.",
+    "translated_text": "I started ibuprofen and now I feel severe nausea and dizziness.",
+    "detected_language": "English",
+    "drugs": [
+      "ibuprofen"
+    ],
+    "symptoms": [
+      "dizziness",
+      "nausea"
+    ],
+    "risk_score": 100,
+    "risk_level": "HIGH",
+    "conclusion": "Elevated safety warning: High clinical risk confirmed after calibration (100% score).",
+    "suggestion": "URGENT: Highly severe indicators or organ comorbidities reported. Discontinue suspected triggers and contact emergency clinical care immediately.",
+    "timestamp": "2026-05-17 21:18:42",
+    "username": "pat_val_512"
+  },
+  {
+    "text": "I took ibuprofen and now I feel severe dizziness.",
+    "original_text": "I took ibuprofen and now I feel severe dizziness.",
+    "translated_text": "I took ibuprofen and now I feel severe dizziness.",
+    "detected_language": "English",
+    "drugs": [
+      "ibuprofen"
+    ],
+    "symptoms": [
+      "dizziness"
+    ],
+    "risk_score": 95,
+    "risk_level": "HIGH",
+    "conclusion": "Elevated safety warning: High clinical risk confirmed after calibration (95% score).",
+    "suggestion": "URGENT: Highly severe indicators or organ comorbidities reported. Discontinue suspected triggers and contact emergency clinical care immediately.",
+    "timestamp": "2026-05-17 21:49:13",
+    "username": "patient_val_1"
+  },
+  {
+    "text": "I started ibuprofen and now I feel severe nausea and dizziness",
+    "original_text": "I started ibuprofen and now I feel severe nausea and dizziness",
+    "translated_text": "I started ibuprofen and now I feel severe nausea and dizziness",
+    "detected_language": "English",
+    "drugs": [
+      "ibuprofen"
+    ],
+    "symptoms": [
+      "dizziness",
+      "nausea"
+    ],
+    "risk_score": 95,
+    "risk_level": "HIGH",
+    "conclusion": "Elevated safety warning: High clinical risk confirmed after calibration (95% score).",
+    "suggestion": "URGENT: Highly severe indicators or organ comorbidities reported. Discontinue suspected triggers and contact emergency clinical care immediately.",
+    "timestamp": "2026-05-17 21:58:58",
+    "username": "patient_val_1"
+  }
+]
